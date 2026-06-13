@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+node_modules/
+vendor/
+*.min.css.map
+*.min.js.map
+.idea/
+.vscode/
